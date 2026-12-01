@@ -393,7 +393,7 @@ While it runs, a **progress bar with a percentage** shows in the status row abov
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
 | Set as default | Makes the entry start automatically when nobody picks one.                                                                           |
 | Restart into this | Boots it once on the next restart; the default does not change. You are asked before the restart.                                 |
-| Create desktop shortcut | Puts a desktop shortcut that restarts into it once (asks to confirm, runs as administrator). Re-create it if you re-add the boot entry. |
+| Create desktop shortcut | Puts a desktop shortcut that restarts into it once (asks in a dialog with _Restart now_ / _Cancel_, runs as administrator). Re-create it if you re-add the boot entry. |
 | Rename         | Changes the entry's name (asks for the new boot menu name).                                                                          |
 | Delete entry   | Removes the entry from the menu after confirmation (_Remove '<name>' from the boot menu? (No files are deleted.)_). The entry of the Windows you are running cannot be deleted. |
 | Refresh        | Re-reads the boot menu.                                                                                                              |
